@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="sistema.logica1/sistema.logica1.csproj" />
+  <Project Path="Sistema.Main/Sistema.Main.csproj" />
+</Solution>
